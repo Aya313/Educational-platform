@@ -1,0 +1,56 @@
+
+              👉 company
+              <VCol cols="12">
+                <AppTextField
+                  v-model="company"
+                  :rules="[requiredValidator]"
+                  label="Company"
+                  placeholder="Themeselection"
+                />
+              </VCol>
+
+              👉 Country
+              <VCol cols="12">
+                <AppSelect
+                  v-model="country"
+                  label="Select Country"
+                  placeholder="Select Country"
+                  :rules="[requiredValidator]"
+                  :items="['USA', 'UK', 'India', 'Australia']"
+                />
+              </VCol>
+
+              <!-- 👉 Contact -->
+              <VCol cols="12">
+                <AppTextField
+                  v-model="contact"
+                  type="number"
+                  :rules="[requiredValidator]"
+                  label="Contact"
+                  placeholder="+1-541-754-3010"
+                />
+              </VCol>
+
+              <!-- 👉 Role -->
+              <VCol cols="12">
+                <AppSelect
+                  v-model="role"
+                  label="Select Role"
+                  placeholder="Select Role"
+                  :rules="[requiredValidator]"
+                  :items="['Admin', 'Author', 'Editor', 'Maintainer', 'Subscriber']"
+                />
+              </VCol>
+
+              <!-- 👉 Plan -->
+              <VCol cols="12">
+                <AppSelect
+                  v-model="plan"
+                  label="Select Plan"
+                  placeholder="Select Plan"
+                  :rules="[requiredValidator]"
+                  :items="['Basic', 'Company', 'Enterprise', 'Team']"
+                />
+              </VCol>
+
+             
